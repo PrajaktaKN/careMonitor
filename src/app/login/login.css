@@ -1,0 +1,78 @@
+/* Full page background */
+:host {
+  display: block;
+  min-height: 100vh;
+  /* background: url('assets/img/The-rise-of-remote-patient-monitoring.jpg') no-repeat center center fixed; */
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Arial, sans-serif;
+}
+
+/* Login box styling */
+.login-container {
+  background: rgba(255, 255, 255, 0.85); /* semi-transparent overlay */
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  max-width: 400px;
+  width: 90%;
+  text-align: center;
+}
+
+/* Heading styling */
+.login-container h2 {
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+/* Form groups */
+.form-group {
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  color: #34495e;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+/* Button styling */
+button {
+  width: 100%;
+  padding: 12px;
+  background-color: #27ae60;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #2ecc71;
+}
+
+.page-container {
+  max-width: 600px!important;
+  margin: 50px auto;
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.85); /* slightly transparent white */
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3); /* shadow */
+  backdrop-filter: blur(5px); /* optional frosted glass effect */
+}
+body, html {
+  background-attachment: fixed; /* background stays in place when scrolling */
+}
